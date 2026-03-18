@@ -1,10 +1,10 @@
-# Heat Current in AFM Dimerized Chain
+# Heat Current in spin Chain
 
 This repository contains Julia code for computing **heat currents** in a spin chain using **exact diagonalization (ED)** and **linear-response theory (LRT)**. It also includes a **DMRG** reference implementation for checking ground-state properties and magnetization.
 
 ---
 
-## 🗂️ Repository Structure
+## Repository Structure
 
 - `functions.jl` 
   - Shared utilities used by the other scripts (spin operators, spectral-density loading, eigenvalue routines, etc.).
@@ -20,7 +20,7 @@ This repository contains Julia code for computing **heat currents** in a spin ch
 
 ---
 
-## ✅ Main Workflow (Compute Heat Current)
+## Main Workflow (Compute Heat Current)
 
 ### 1) Generate eigenvalues & eigenstates (Exact Diagonalization)
 
@@ -37,7 +37,7 @@ This produces an output folder like `heat_lrt_interp_parallel_<date>_.../` with 
 
 ---
 
-## 🧪 DMRG Check (Optional)
+## DMRG Check (Optional)
 
 `AFM_chain/DMRG.jl` is a small DMRG reference to compute the ground-state energy and magnetization per site. It is useful for sanity checks.
 
@@ -45,7 +45,7 @@ The output is written to a folder like `DMRG_spectrum_<date>_N10_eps1.0_delta0.2
 
 ---
 
-## 📦 Dependencies
+## Dependencies
 
 This project is written in **Julia** and uses the following packages (as seen in the scripts):
 - `DelimitedFiles` (standard library)
@@ -62,7 +62,7 @@ This project is written in **Julia** and uses the following packages (as seen in
 
 ---
 
-## 🔎 Notes
+## Notes
 
 - The core physics logic lives in `functions.jl` (operator construction, spectral loading, current computation helpers).
 - The scripts are written to be run from `AFM_chain/`.
